@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "har-window-leakage"
+version = "0.1.0"
+description = "Matched evaluation of shared sensor windows and subject generalization in UCI HAR"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["numpy==2.2.6", "matplotlib==3.11.2"]
+
+[project.scripts]
+har-leakage = "harcheck.report:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

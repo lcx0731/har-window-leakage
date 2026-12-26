@@ -1,0 +1,155 @@
+{
+  "source": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+  "archive_sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+  "matched": {
+    "seed": 20261226,
+    "participants": 21,
+    "pairs": 420,
+    "predictions_per_protocol": 15120,
+    "decisions_per_target": 720,
+    "shared_half_pairs_in_training": 6752,
+    "probes_with_shared_half_in_allowed": 6962,
+    "nearest_with_shared_half_in_allowed": 2499,
+    "allowed_rows_replaced": 7662,
+    "accuracy": {
+      "allowed": 0.9293650793650794,
+      "purged": 0.9175925925925926,
+      "unseen": 0.8064814814814815
+    },
+    "paired_changes": {
+      "allowed_vs_purged": {
+        "wins": 273,
+        "losses": 95,
+        "ties": 14752
+      },
+      "purged_vs_unseen": {
+        "wins": 1787,
+        "losses": 107,
+        "ties": 13226
+      }
+    },
+    "target_accuracies_sorted_by_unseen": [
+      {
+        "allowed": 0.8847222222222222,
+        "purged": 0.8680555555555556,
+        "unseen": 0.6138888888888889
+      },
+      {
+        "allowed": 0.8555555555555555,
+        "purged": 0.8388888888888889,
+        "unseen": 0.6791666666666667
+      },
+      {
+        "allowed": 0.95,
+        "purged": 0.9458333333333333,
+        "unseen": 0.6916666666666667
+      },
+      {
+        "allowed": 0.9402777777777778,
+        "purged": 0.9222222222222223,
+        "unseen": 0.7013888888888888
+      },
+      {
+        "allowed": 0.9027777777777778,
+        "purged": 0.8833333333333333,
+        "unseen": 0.7361111111111112
+      },
+      {
+        "allowed": 0.8861111111111111,
+        "purged": 0.875,
+        "unseen": 0.7444444444444445
+      },
+      {
+        "allowed": 0.9,
+        "purged": 0.8694444444444445,
+        "unseen": 0.75
+      },
+      {
+        "allowed": 0.9069444444444444,
+        "purged": 0.8944444444444445,
+        "unseen": 0.7777777777777778
+      },
+      {
+        "allowed": 0.8777777777777778,
+        "purged": 0.8597222222222223,
+        "unseen": 0.7902777777777777
+      },
+      {
+        "allowed": 0.9513888888888888,
+        "purged": 0.95,
+        "unseen": 0.7930555555555555
+      },
+      {
+        "allowed": 0.9458333333333333,
+        "purged": 0.9333333333333333,
+        "unseen": 0.7958333333333333
+      },
+      {
+        "allowed": 0.9083333333333333,
+        "purged": 0.8902777777777777,
+        "unseen": 0.8361111111111111
+      },
+      {
+        "allowed": 0.9208333333333333,
+        "purged": 0.9152777777777777,
+        "unseen": 0.8375
+      },
+      {
+        "allowed": 0.9375,
+        "purged": 0.925,
+        "unseen": 0.8555555555555555
+      },
+      {
+        "allowed": 0.9611111111111111,
+        "purged": 0.95,
+        "unseen": 0.8638888888888889
+      },
+      {
+        "allowed": 0.9388888888888889,
+        "purged": 0.9416666666666667,
+        "unseen": 0.8777777777777778
+      },
+      {
+        "allowed": 0.9527777777777777,
+        "purged": 0.9305555555555556,
+        "unseen": 0.8791666666666667
+      },
+      {
+        "allowed": 0.9666666666666667,
+        "purged": 0.9583333333333334,
+        "unseen": 0.9111111111111111
+      },
+      {
+        "allowed": 0.9597222222222223,
+        "purged": 0.9569444444444445,
+        "unseen": 0.9138888888888889
+      },
+      {
+        "allowed": 0.9833333333333333,
+        "purged": 0.9805555555555555,
+        "unseen": 0.9222222222222223
+      },
+      {
+        "allowed": 0.9861111111111112,
+        "purged": 0.9805555555555555,
+        "unseen": 0.9652777777777778
+      }
+    ]
+  },
+  "official": {
+    "train_windows": 7352,
+    "test_windows": 2947,
+    "test_participants": 9,
+    "correct": 2460,
+    "accuracy": 0.8347472005429251,
+    "mean_participant_accuracy": 0.8310942125273477,
+    "activity_recall": [
+      0.8104838709677419,
+      0.8131634819532909,
+      0.6952380952380952,
+      0.8004073319755601,
+      0.8515037593984962,
+      1.0
+    ]
+  }
+}
